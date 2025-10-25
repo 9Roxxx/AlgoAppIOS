@@ -1,0 +1,48 @@
+﻿╤ЄЁєъЄєЁр яряюъ
+╤хЁшщэ√щ эюьхЁ Єюьр: 5E82-2723
+C:\USERS\AKBAR\ALGOAPPIOS\LIB
+|   main.dart
+|   
++---config
+|       app_config.dart
+|       
++---models
+|       ai_message.dart
+|       deposit.dart
+|       product.dart
+|       profile.dart
+|       transaction.dart
+|       user.dart
+|       
++---providers
+|       ai_provider.dart
+|       auth_provider.dart
+|       deposit_provider.dart
+|       profile_provider.dart
+|       shop_provider.dart
+|       
++---router
+|       app_router.dart
+|       
++---screens
+|       ai_chat_screen.dart
+|       deposits_screen.dart
+|       home_screen.dart
+|       leaderboard_screen.dart
+|       login_screen.dart
+|       main_screen.dart
+|       profile_screen.dart
+|       shop_screen.dart
+|       splash_screen.dart
+|       transactions_screen.dart
+|       
++---services
+|       api_service.dart
+|       auth_service.dart
+|       
+\---widgets
+        balance_card.dart
+        deposit_card.dart
+        product_card.dart
+        transaction_list_item.dart
+        
